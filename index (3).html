@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة فرح رمضان وهند</title>
+<meta name="theme-color" content="#f4a6b8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b3122e;--rose:#e85d75;--pink:#f4a6b8;--blush:#fde4e8;--beige:#f1e0cc;--off:#fff9f4;--ink:#5a1a28}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;color:var(--ink);line-height:1.8;overflow-x:hidden;background:linear-gradient(160deg,var(--off),var(--blush) 45%,var(--beige));background-attachment:fixed}
+body.lock{overflow:hidden;height:100vh}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+
+.glass{background:rgba(255,255,255,.34);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.75);box-shadow:0 10px 40px rgba(179,18,46,.14),inset 0 1px 0 rgba(255,255,255,.9);border-radius:28px}
+section{max-width:520px;margin:0 auto;padding:0 18px 22px;text-align:center}
+.pad{padding:30px 20px}
+h2{font-family:'Amiri',serif;font-size:1.9rem;color:var(--red);line-height:1.4;margin-bottom:6px}
+
+.hero{min-height:100svh;display:flex;align-items:center;padding-top:30px}
+.hero .glass{width:100%;padding:38px 18px}
+.verse{font-family:'Amiri',serif;font-size:1.2rem;line-height:2;color:var(--red)}
+.verse small{display:block;font-size:.8rem;opacity:.7}
+.inv{margin:18px 0 0;font-size:1rem}
+.names{font-family:'Aref Ruqaa',serif;font-weight:700;font-size:clamp(3.6rem,19vw,6.2rem);line-height:1.3;background:linear-gradient(120deg,var(--red),var(--rose) 55%,#d4768a);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 12px rgba(255,255,255,.7))}
+.names i{font-style:normal;display:block;font-size:.45em;line-height:.9;animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+.dates{font-size:1.05rem}.dates b{font-family:'Amiri',serif;font-size:1.3rem;color:var(--red)}
+.hint{margin-top:16px;font-size:.85rem;opacity:.7}
+
+.arch{width:min(78%,320px);aspect-ratio:4/5;margin:0 auto;border-radius:999px 999px 26px 26px;padding:9px}
+.arch .in{width:100%;height:100%;border-radius:999px 999px 20px 20px;overflow:hidden;background:linear-gradient(160deg,var(--blush),var(--pink));display:flex;align-items:center;justify-content:center;color:var(--red);font-size:.95rem;padding:20px}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:14px}
+.cd div{border-radius:20px;padding:14px 2px}
+.cd b{display:block;font-family:'Amiri',serif;font-size:2rem;line-height:1.1;color:var(--red)}
+.cd span{font-size:.85rem}
+
+.row{padding:12px 0}.row+.row{border-top:1px solid rgba(179,18,46,.18)}
+.row small{display:block;color:var(--rose);font-size:.9rem}
+.row strong{font-family:'Amiri',serif;font-size:1.4rem;color:var(--red)}
+.row em{display:block;font-style:normal;font-size:.95rem}
+.btn{display:inline-block;margin:16px 5px 0;padding:13px 28px;border-radius:50px;border:1px solid rgba(255,255,255,.8);background:linear-gradient(135deg,var(--rose),var(--red));color:#fff;font:700 1rem 'Tajawal',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 8px 22px rgba(179,18,46,.3)}
+.btn.o{background:rgba(255,255,255,.5);color:var(--red);box-shadow:none}
+.btn:focus-visible,#mute:focus-visible,.logo:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.cake{font-family:'Amiri',serif;font-size:1.45rem;color:var(--red);line-height:1.8}
+.dua{font-family:'Amiri',serif;font-size:1.25rem;line-height:2}
+
+.credit{padding:10px 0 50px}
+.logo{display:inline-flex;align-items:center;gap:10px;background:none;border:0;cursor:pointer;color:var(--ink);font:500 .95rem 'Tajawal',sans-serif}
+.logo svg{width:46px;height:46px;filter:drop-shadow(0 4px 8px rgba(179,18,46,.3))}
+.logo b{display:block;font-family:'Aref Ruqaa',serif;font-size:1.25rem;color:var(--red)}
+#sheet{position:fixed;inset:0;z-index:90;display:none;align-items:flex-end;justify-content:center;background:rgba(90,26,40,.3);padding:18px}
+#sheet.on{display:flex}
+#sheet .glass{width:100%;max-width:420px;padding:24px 18px;background:rgba(255,249,244,.8);text-align:center}
+
+
+#splash{position:fixed;inset:0;z-index:100;perspective:1200px;overflow:hidden}
+#splash.gone{visibility:hidden}
+.glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#fffdf8,#fde4e8 55%,#f4a6b8);transition:opacity 1.6s ease .5s}
+.door{position:absolute;top:0;bottom:0;width:50.3%;background:linear-gradient(160deg,#f9d9df,#e8909f 55%,#c9184a);transition:transform 2.2s cubic-bezier(.55,.05,.2,1);box-shadow:inset 0 0 0 10px rgba(255,249,244,.6),inset 0 0 0 12px rgba(179,18,46,.35),0 0 50px rgba(90,26,40,.45)}
+.door.l{left:0;transform-origin:left center}
+.door.r{right:0;transform-origin:right center}
+.door i{position:absolute;inset:36px 28px;border:2px solid rgba(255,249,244,.75);border-radius:999px 999px 14px 14px;background:repeating-linear-gradient(45deg,transparent 0 13px,rgba(255,255,255,.16) 13px 14px),repeating-linear-gradient(-45deg,transparent 0 13px,rgba(255,255,255,.16) 13px 14px)}
+.door::after{content:"";position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3c4,#d4a73c);box-shadow:0 0 12px rgba(255,236,170,.9)}
+.door.l::after{right:16px}.door.r::after{left:16px}
+.knock{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:24px;transition:opacity .5s}
+.knock .glass{padding:30px 24px;text-align:center;max-width:300px;background:rgba(255,249,244,.55)}
+.knock p{font-family:'Amiri',serif;font-size:1.4rem;color:var(--red);margin:6px 0 4px}
+.knock small{display:block;opacity:.8}
+.heart{font-size:3.2rem;color:var(--red);animation:beat 1.2s ease-in-out infinite;display:block;line-height:1.2}
+#splash.open .door.l{transform:rotateY(105deg)}
+#splash.open .door.r{transform:rotateY(-105deg)}
+#splash.open .glow{opacity:0}
+#splash.open .knock{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.door,.glow{transition-duration:.01s}}
+#mute{position:fixed;top:14px;left:14px;z-index:60;width:44px;height:44px;border-radius:50%;display:none;cursor:pointer;font-size:1.1rem;color:var(--red);padding:0}
+.rip{position:fixed;z-index:200;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(244,166,184,.7) 40%,transparent 70%);animation:rip .7s ease-out forwards}
+@keyframes rip{to{transform:scale(7);opacity:0}}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.names i,.heart,.rip{animation:none}}
+</style>
+</head>
+<body class="lock">
+<canvas id="gl"></canvas>
+
+<div id="splash" role="dialog" aria-label="باب الدعوة">
+  <div class="glow"></div>
+  <div class="door l"><i></i></div>
+  <div class="door r"><i></i></div>
+  <div class="knock"><div class="glass">
+    <span class="heart">♥</span>
+    <p>رمضان وهند بيدعوكم</p>
+    <small>المس الباب عشان يتفتح</small>
+    <button class="btn" id="open">ادخل يا عمري ♥</button>
+  </div></div>
+</div>
+
+<button id="mute" class="glass" aria-label="تشغيل أو إيقاف الموسيقى">♪</button>
+<!-- حط الأغنية هنا باسم music.mp3 جنب index.html -->
+<audio id="music" src="music.mp3" loop preload="none"></audio>
+
+<main>
+<section class="hero"><div class="glass">
+  <div class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾<small>سورة الروم – آية ٢١</small></div>
+  <p class="inv">يسعدنا حضوركم فرحنا</p>
+  <h1 class="names">رمضان<i>♥</i>هند</h1>
+  <p class="dates"><b>٤ رجب ١٤٤٨ هـ</b><br>الأحد ١٣ ديسمبر ٢٠٢٦ م</p>
+  <p class="hint">اسحب لتحت، وجرّب تلمس الشاشة ✨</p>
+</div></section>
+
+<section class="rv"><div class="glass arch"><div class="in">
+  <!-- صورتكم: ضعها باسم couple.jpg جنب index.html -->
+  <img src="couple.jpg" alt="رمضان وهند" onerror="this.remove();document.querySelector('.arch .in').textContent='مكان صورتكم (couple.jpg)'">
+</div></div></section>
+
+<section class="rv"><div class="glass pad">
+  <h2>باقي على الفرحة</h2><small>بتوقيت القاهرة</small>
+  <div class="cd" id="cd">
+    <div class="glass"><b id="d">0</b><span>يوم</span></div>
+    <div class="glass"><b id="h">0</b><span>ساعة</span></div>
+    <div class="glass"><b id="m">0</b><span>دقيقة</span></div>
+    <div class="glass"><b id="s">0</b><span>ثانية</span></div>
+  </div>
+  <p class="cake" id="done" hidden>الفرح النهارده، نورتونا ♥</p>
+</div></section>
+
+<section class="rv"><div class="glass pad">
+  <h2>تفاصيل الفرح</h2>
+  <div class="row"><small>التاريخ</small><strong>الأحد ١٣ ديسمبر ٢٠٢٦</strong><em>٤ رجب ١٤٤٨ هـ</em></div>
+  <div class="row"><small>الساعة</small><strong>٦ مساءً</strong></div>
+  <div class="row"><small>المكان</small><strong>قاعة فور سيزون</strong><em>طريق اللبيبي، في اتجاه هرم سقارة</em></div>
+  <a class="btn" href="https://maps.app.goo.gl/1md1gtDjysz4qeQ6A?g_st=aw" target="_blank" rel="noopener">افتح اللوكيشن</a>
+  <button class="btn o" id="ics" type="button">أضف للتقويم</button>
+</div></section>
+
+<section class="rv"><div class="glass pad">
+  <p class="cake">متتأخروش بقى…<br>الجاتوه مستنيكم 🎂</p>
+</div></section>
+
+<section class="rv"><div class="glass pad">
+  <p class="dua">بارك الله لهما وبارك عليهما<br>وجمع بينهما في خير</p>
+  <h2 class="names" style="font-size:2.8rem;margin-top:8px">رمضان وهند</h2>
+</div></section>
+
+<section class="credit"><button class="logo" id="logo" aria-label="صفحة منه صلاح">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e85d75"/><stop offset="1" stop-color="#b3122e"/></linearGradient></defs><circle cx="32" cy="32" r="30" fill="url(#g)" stroke="#fff" stroke-width="2"/><path d="M32 48C18 38 15 30 20 25c4-4 9-2 12 2 3-4 8-6 12-2 5 5 2 13-12 23z" fill="#fff9f4" opacity=".95"/><text x="32" y="39" text-anchor="middle" font-family="Aref Ruqaa,serif" font-size="17" font-weight="700" fill="#b3122e">م</text></svg>
+  <span>صُنع بكل حب من<b>منه صلاح</b></span></button></section>
+</main>
+
+<div id="sheet"><div class="glass">
+  <h2>منه صلاح</h2>
+  <a class="btn" id="lp" href="#" target="_blank" rel="noopener">الصفحة الشخصية</a>
+  <a class="btn o" id="lb" href="#" target="_blank" rel="noopener">البراند</a>
+  <br><button class="btn o" id="close" type="button">إغلاق</button>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ===== إعدادات سهلة ===== */
+const WEDDING=new Date("2026-12-13T18:00:00+02:00"); // ٦ مساءً بتوقيت القاهرة
+const LINK_PERSONAL="https://www.facebook.com/share/1CR2TD54jn/";      // ← لينك صفحة منه الشخصية
+const LINK_BRAND="https://example.com/menna-brand";   // ← لينك البراند
+const $=id=>document.getElementById(id);
+
+/* ===== صوت يتولّد بالكود ===== */
+let ac;
+function sfx(){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const t=ac.currentTime;
+    [988,1319,1760].forEach((f,i)=>{
+      const o=ac.createOscillator(),g=ac.createGain();
+      o.type='sine';o.frequency.value=f*(.985+Math.random()*.03);
+      g.gain.setValueAtTime(.0001,t+i*.06);
+      g.gain.exponentialRampToValueAtTime(.09,t+i*.06+.02);
+      g.gain.exponentialRampToValueAtTime(.0001,t+i*.06+.55);
+      o.connect(g).connect(ac.destination);o.start(t+i*.06);o.stop(t+i*.06+.6);
+    });
+  }catch(e){}
+}
+function ripple(x,y){const r=document.createElement('div');r.className='rip';r.style.left=x+'px';r.style.top=y+'px';document.body.appendChild(r);setTimeout(()=>r.remove(),700)}
+let burst=()=>{};
+document.addEventListener('pointerdown',e=>{ripple(e.clientX,e.clientY);sfx();burst(e.clientX,e.clientY)});
+
+/* ===== الموسيقى ===== */
+const music=$('music'),mute=$('mute');
+const MUSIC_START=0; // ← ثانية بداية الأغنية (مثلاً 12 لو عايزها تبدأ من "ادخلي يا عمري")
+function thud(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const t=ac.currentTime,o=ac.createOscillator(),g=ac.createGain();
+  o.frequency.setValueAtTime(110,t);o.frequency.exponentialRampToValueAtTime(40,t+.5);g.gain.setValueAtTime(.35,t);g.gain.exponentialRampToValueAtTime(.001,t+.7);
+  o.connect(g).connect(ac.destination);o.start(t);o.stop(t+.7)}catch(e){}}
+$('open').addEventListener('click',()=>{
+  const sp=$('splash');if(sp.classList.contains('open'))return;
+  thud();sp.classList.add('open');
+  try{music.currentTime=MUSIC_START}catch(e){}
+  music.volume=.7;music.play().then(()=>{mute.style.display='block'}).catch(()=>{});
+  setTimeout(()=>document.body.classList.remove('lock'),1200);
+  setTimeout(()=>sp.classList.add('gone'),2800);
+  setTimeout(autoShow,4500);
+});
+
+/* ===== عرض تلقائي: الأقسام تطلع واحد ورا التاني من غير ما الضيف يسكرول ===== */
+const STEP_MS=4200; // ← الوقت بين كل قسم (بالمللي ثانية)
+let autoOn=true;
+['wheel','touchmove','keydown'].forEach(ev=>addEventListener(ev,()=>{autoOn=false},{passive:true}));
+function autoShow(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  const secs=[...document.querySelectorAll('main section')].slice(1);
+  let i=0;
+  (function next(){
+    if(!autoOn||i>=secs.length)return;
+    secs[i++].scrollIntoView({behavior:'smooth',block:'center'});
+    setTimeout(next,STEP_MS);
+  })();
+}
+mute.addEventListener('click',()=>{if(music.paused){music.play();mute.style.opacity=1}else{music.pause();mute.style.opacity=.5}});
+
+/* ===== العدّاد ===== */
+function tick(){
+  const diff=WEDDING-new Date();
+  if(diff<=0){$('cd').hidden=true;$('done').hidden=false;return}
+  const s=Math.floor(diff/1000);
+  $('d').textContent=Math.floor(s/86400);$('h').textContent=Math.floor(s%86400/3600);
+  $('m').textContent=Math.floor(s%3600/60);$('s').textContent=s%60;
+}
+tick();setInterval(tick,1000);
+
+/* ===== تقويم ===== */
+$('ics').addEventListener('click',()=>{
+  const c=["BEGIN:VCALENDAR","VERSION:2.0","BEGIN:VEVENT","UID:ramadan-hind-2026@wedding","DTSTAMP:20261201T000000Z","DTSTART:20261213T160000Z","DTEND:20261213T200000Z","SUMMARY:فرح رمضان وهند","LOCATION:قاعة فور سيزون - طريق اللبيبي - اتجاه هرم سقارة","DESCRIPTION:https://maps.app.goo.gl/1md1gtDjysz4qeQ6A","END:VEVENT","END:VCALENDAR"].join("\r\n");
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([c],{type:'text/calendar;charset=utf-8'}));a.download='wedding.ics';document.body.appendChild(a);a.click();a.remove();
+});
+
+/* ===== لوجو منه ===== */
+$('lp').href=LINK_PERSONAL;$('lb').href=LINK_BRAND;
+$('logo').onclick=()=>$('sheet').classList.add('on');
+$('close').onclick=()=>$('sheet').classList.remove('on');
+$('sheet').onclick=e=>{if(e.target.id==='sheet')$('sheet').classList.remove('on')};
+
+/* ===== ظهور عند التمرير ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* ===== Three.js: قلوب وورود وشموع وبتلات ===== */
+if(window.THREE){(()=>{
+  const T=THREE,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const r=new T.WebGLRenderer({canvas:$('gl'),alpha:true,antialias:true});
+  r.setPixelRatio(Math.min(devicePixelRatio,1.5));
+  const sc=new T.Scene(),cam=new T.PerspectiveCamera(55,1,.1,60);cam.position.z=9;
+  sc.add(new T.AmbientLight(0xffe9ee,.85));
+  const dl=new T.DirectionalLight(0xffffff,.95);dl.position.set(3,5,6);sc.add(dl);
+  let W=9;
+  function size(){r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();W=Math.tan(cam.fov*Math.PI/360)*9*cam.aspect}
+  size();addEventListener('resize',size);
+
+  const pal=[0xb3122e,0xe85d75,0xf4a6b8,0xff8fa3,0xc9184a];
+  const pick=()=>pal[Math.random()*pal.length|0];
+  const hs=new T.Shape();
+  hs.moveTo(.25,.25);hs.bezierCurveTo(.25,.25,.2,0,0,0);hs.bezierCurveTo(-.3,0,-.3,.35,-.3,.35);
+  hs.bezierCurveTo(-.3,.55,-.1,.77,.25,.95);hs.bezierCurveTo(.6,.77,.8,.55,.8,.35);
+  hs.bezierCurveTo(.8,.35,.8,0,.5,0);hs.bezierCurveTo(.35,0,.25,.25,.25,.25);
+  const hg=new T.ExtrudeGeometry(hs,{depth:.25,bevelEnabled:true,bevelSize:.08,bevelThickness:.1,bevelSegments:3,curveSegments:14});
+  hg.center();hg.rotateZ(Math.PI);
+  const heartMat=c=>new T.MeshPhongMaterial({color:c,shininess:100,transparent:true});
+
+  const fl=[];
+  function add(o,s){o.scale.setScalar(s);o.position.set((Math.random()*2-1)*W*1.05,Math.random()*18-9,Math.random()*6-4);sc.add(o);const f={o,vy:.006+Math.random()*.01,sp:.004+Math.random()*.012,ph:Math.random()*6.3};fl.push(f);return f}
+
+  for(let i=0;i<16;i++)add(new T.Mesh(hg,heartMat(pick())),.45+Math.random()*.5);
+
+  function rose(){
+    const g=new T.Group(),inner=new T.Group();g.add(inner);
+    for(let i=0;i<6;i++){
+      const m=new T.Mesh(new T.SphereGeometry(.55-i*.08,14,8,0,Math.PI*2,Math.PI/2,Math.PI/2*.85),
+        new T.MeshPhongMaterial({color:i%2?0xc9184a:0xb3122e,side:T.DoubleSide,shininess:60}));
+      m.position.y=i*.05;m.rotation.y=i*1.1;m.scale.y=.9;inner.add(m);
+    }
+    g.rotation.x=-1;g.userData.inner=inner;return g;
+  }
+  for(let i=0;i<7;i++){const g=rose();add(g,.7+Math.random()*.5).spin=g.userData.inner}
+
+  const ft=document.createElement('canvas');ft.width=ft.height=64;
+  const cx=ft.getContext('2d'),gr=cx.createRadialGradient(32,32,2,32,32,30);
+  gr.addColorStop(0,'#fff');gr.addColorStop(.25,'#ffe9a8');gr.addColorStop(.6,'rgba(255,170,70,.55)');gr.addColorStop(1,'rgba(255,170,70,0)');
+  cx.fillStyle=gr;cx.fillRect(0,0,64,64);
+  const flameTex=new T.CanvasTexture(ft),flames=[];
+  for(let i=0;i<8;i++){
+    const c=new T.Group();
+    c.add(new T.Mesh(new T.CylinderGeometry(.14,.14,.8,12),new T.MeshPhongMaterial({color:0xfff1e0,shininess:30})));
+    const f=new T.Sprite(new T.SpriteMaterial({map:flameTex,blending:T.AdditiveBlending,depthWrite:false,transparent:true}));
+    f.position.y=.75;f.scale.set(1,1.3,1);c.add(f);flames.push(f);add(c,.9);
+  }
+
+  const pt=document.createElement('canvas');pt.width=pt.height=32;
+  const pc=pt.getContext('2d');pc.fillStyle='#f4a6b8';pc.beginPath();pc.ellipse(16,16,9,14,.6,0,6.3);pc.fill();
+  const N=70,pp=new Float32Array(N*3);
+  for(let i=0;i<N;i++){pp[i*3]=(Math.random()*2-1)*W;pp[i*3+1]=Math.random()*18-9;pp[i*3+2]=Math.random()*8-5}
+  const pg=new T.BufferGeometry();pg.setAttribute('position',new T.BufferAttribute(pp,3));
+  sc.add(new T.Points(pg,new T.PointsMaterial({size:.28,map:new T.CanvasTexture(pt),transparent:true,depthWrite:false})));
+
+  const bs=[];
+  for(let i=0;i<14;i++){const m=new T.Mesh(hg,heartMat(pick()));m.visible=false;sc.add(m);bs.push({m,vx:0,vy:0,l:0})}
+  let bi=0;
+  burst=(x,y)=>{
+    const v=new T.Vector3(x/innerWidth*2-1,-y/innerHeight*2+1,.5).unproject(cam).sub(cam.position).normalize();
+    const p=cam.position.clone().add(v.multiplyScalar(-cam.position.z/v.z));
+    for(let k=0;k<6;k++){const b=bs[bi++%bs.length],a=Math.random()*6.3,s=.04+Math.random()*.06;
+      b.m.position.copy(p);b.m.material.color.setHex(pick());b.vx=Math.cos(a)*s;b.vy=Math.sin(a)*s+.03;b.l=1;b.m.visible=true}
+  };
+
+  let mx=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1});
+  let t=0;
+  (function loop(){
+    requestAnimationFrame(loop);if(document.hidden)return;
+    t+=.016;
+    for(const f of fl){
+      const o=f.o;
+      if(!still){o.position.y+=f.vy;o.position.x+=Math.sin(t+f.ph)*.004;o.rotation.y+=f.sp}
+      if(f.spin)f.spin.rotation.y+=.01;
+      if(o.position.y>9.5){o.position.y=-9.5;o.position.x=(Math.random()*2-1)*W*1.05}
+    }
+    flames.forEach((f,i)=>{const s=1+Math.sin(t*9+i*2)*.1;f.scale.set(s,1.3*s,1)});
+    const a=pg.attributes.position;
+    for(let i=0;i<N;i++){a.array[i*3+1]-=.012+(i%5)*.002;a.array[i*3]+=Math.sin(t+i)*.004;if(a.array[i*3+1]<-9)a.array[i*3+1]=9}
+    a.needsUpdate=true;
+    for(const b of bs){if(!b.l)continue;b.l-=.025;b.m.position.x+=b.vx;b.m.position.y+=b.vy;b.m.rotation.y+=.2;
+      b.m.scale.setScalar(Math.max(b.l,0)*.35);b.m.material.opacity=Math.max(b.l,0);if(b.l<=0){b.l=0;b.m.visible=false}}
+    cam.position.x+=(mx*.8-cam.position.x)*.03;
+    sc.rotation.y=scrollY*.0004;
+    cam.lookAt(0,0,0);
+    r.render(sc,cam);
+  })();
+})()}
+</script>
+</body>
+</html>

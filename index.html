@@ -136,7 +136,7 @@ h2{font-family:'Amiri',serif;font-size:1.9rem;color:var(--red);line-height:1.4;m
   <h2>تفاصيل الفرح</h2>
   <div class="row"><small>التاريخ</small><strong>الأحد ١٣ ديسمبر ٢٠٢٦</strong><em>٤ رجب ١٤٤٨ هـ</em></div>
   <div class="row"><small>الساعة</small><strong>٦ مساءً</strong></div>
-  <div class="row"><small>المكان</small><strong>قاعة فور سيزون</strong><em>طريق اللبيبي، في اتجاه هرم سقارة</em></div>
+  <div class="row"><small>المكان</small><strong>قاعة فور سيزون</strong><em>طريق اللبيني، في اتجاه هرم سقارة</em></div>
   <a class="btn" href="https://maps.app.goo.gl/1md1gtDjysz4qeQ6A?g_st=aw" target="_blank" rel="noopener">افتح اللوكيشن</a>
   <button class="btn o" id="ics" type="button">أضف للتقويم</button>
 </div></section>
@@ -172,7 +172,7 @@ const $=id=>document.getElementById(id);
 
 /* ===== صوت يتولّد بالكود ===== */
 let ac;
-function sfx(){
+function sfx(){return;
   try{
     ac=ac||new (window.AudioContext||window.webkitAudioContext)();
     const t=ac.currentTime;
